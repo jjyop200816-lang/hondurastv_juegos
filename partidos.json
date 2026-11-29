@@ -250,11 +250,11 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+        "stream": "http://179.43.96.253:8000/play/a2c3/index.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTU5NTE4MDY5MDY6Y2RubGl2ZXR2LnR2OmViMjE0NDliMjQwNTIzNzkuMzhhOGNhNTU2N2ZiZWM4YzQ2NGVjMTU4Y2E5ZTgyMjAzNjJjZjVlZDA4NmUxNmI1YjA0MjlmMmFmNmIxYTAxYQ"
       }
     ],
     "estado": "programado"
@@ -288,7 +288,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://38.188.186.47:4000/play/a015/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
       }
     ],
     "estado": "programado"
