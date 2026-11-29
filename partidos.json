@@ -1,81 +1,13 @@
 [
   {
-    "fecha": "28 de noviembre de 2026 | 7:15 a.m.",
-    "hora": "7:15 a.m.",
-    "start": "2026-11-28T12:00:00Z",
-    "end": "2026-11-28T14:25:00Z",
-    "equipo1": "Al-Hazem SC",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/NDQmYDlb8i7OL0NdrjQvyQ_500x500.png",
-    "equipo2": "Al-Nassr",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Pb3KllpKi3APWoIeHOrQyw_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTU4NzA4MDUwMDg6Y2RubGl2ZXR2LnR2OmYzYWY3MjdkNTgxODFjMzEuMWM3NjExN2M3NGQyNGUxMWRjNWE5ODdlODc0MGMxNmEzMzM1NDkwNDE1MGMxNzdhYjQxZDIyNmViZDczZjQ5Ng"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 8:00 a.m.",
-    "hora": "8:00 a.m.",
-    "start": "2026-11-28T12:45:00Z",
-    "end": "2026-11-28T15:10:00Z",
-    "equipo1": "Real Betis",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/XDClkrMKtkm3UTP2YKN6oQ_500x500.png",
-    "equipo2": "Rayo Vallecano",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/WVBerNAwvOewUNzDJKnuww_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 9:30 a.m.",
-    "hora": "9:30 a.m.",
-    "start": "2026-11-28T14:15:00Z",
-    "end": "2026-11-28T16:40:00Z",
-    "equipo1": "Hamburger SV",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rXMk0PE2dKMpL6sVX9sTQQ_500x500.png",
-    "equipo2": "Bayern München",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/-_cmntP5q_pHL7g5LfkRiw_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-11-28T14:45:00Z",
-    "end": "2026-11-28T17:10:00Z",
-    "equipo1": "Leeds United",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/5dqfOKpjjW6EwTAx_FysKQ_500x500.png",
-    "equipo2": "Coventry City",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KHpmY4tIwqiutl8Cfl0MAw_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU4NzA4MTEyMTg6Y2RubGl2ZXR2LnR2OjYxZmM5YWVkMTY5NjM1N2MuMDRlZDE0MDYzNGU0OWQyOWJhNjUxOGY5MWY1ZTFjZjYxYThkMjVkYTBlOTQwMzcwNDEyZTAzMmQ1YTFiZDNkNQ|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-11-28T14:45:00Z",
-    "end": "2026-11-28T17:10:00Z",
-    "equipo1": "Manchester United",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/udQ6ns69PctCv143h-GeYw_500x500.png",
-    "equipo2": "Brentford",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 7:00 a.m.",
+    "hora": "7:00 a.m.",
+    "start": "2026-11-29T11:45:00Z",
+    "end": "2026-11-29T14:10:00Z",
+    "equipo1": "Everton",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/C3J47ea36cMBc4XPbp9aaA_500x500.png",
+    "equipo2": "Liverpool",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -83,24 +15,28 @@
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 4",
+        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 10:15 a.m.",
-    "hora": "10:15 a.m.",
-    "start": "2026-11-28T15:00:00Z",
-    "end": "2026-11-28T17:25:00Z",
-    "equipo1": "Málaga",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/cPQnNrl3qcM5x70V14TuYA_500x500.png",
-    "equipo2": "Athletic Club",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/WnwStUjLyaWfqWoT2gpX-w_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 8:00 a.m.",
+    "hora": "8:00 a.m.",
+    "start": "2026-11-29T12:45:00Z",
+    "end": "2026-11-29T15:10:00Z",
+    "equipo1": "Valencia",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QPbjvDwI_0Wuu4tCS2O6uw_500x500.png",
+    "equipo2": "Osasuna",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/pk-hNCNpGM_JDoHHvLVF-Q_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -110,14 +46,90 @@
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 12:00 p.m.",
-    "hora": "12:00 p.m.",
-    "start": "2026-11-28T16:45:00Z",
-    "end": "2026-11-28T19:10:00Z",
-    "equipo1": "Torino",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ovE3HSEx4GWXkW8GU7KVhA_500x500.png",
-    "equipo2": "Lazio",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VCmS5WyitnqY3ECAr0UYGw_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 8:45 a.m.",
+    "hora": "8:45 a.m.",
+    "start": "2026-11-29T13:30:00Z",
+    "end": "2026-11-29T15:55:00Z",
+    "equipo1": "Lech Poznań",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/llb7BEhclH9k0ioe8rTU_Q_500x500.png",
+    "equipo2": "Pogon Szczecin",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WUDgte53yMralab_toMeRA_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 9:05 a.m.",
+    "hora": "9:05 a.m.",
+    "start": "2026-11-29T13:50:00Z",
+    "end": "2026-11-29T16:15:00Z",
+    "equipo1": "Brighton & Hove Albion",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/EKIe0e-ZIphOcfQAwsuEEQ_500x500.png",
+    "equipo2": "Newcastle",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/96CcNNQ0AYDAbssP0V9LuQ_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 9:05 a.m.",
+    "hora": "9:05 a.m.",
+    "start": "2026-11-29T13:50:00Z",
+    "end": "2026-11-29T16:15:00Z",
+    "equipo1": "Crystal Palace",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/8piQOzndGmApKYTcvyN9vA_500x500.png",
+    "equipo2": "Hull City",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/riiyZbb1JHuFQgZ3831jUQ_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 9:05 a.m.",
+    "hora": "9:05 a.m.",
+    "start": "2026-11-29T13:50:00Z",
+    "end": "2026-11-29T16:15:00Z",
+    "equipo1": "Fulham",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Gh7_5p3n364p4vxeM8FhNg_500x500.png",
+    "equipo2": "AFC Bournemouth",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IcOt-hrK04B-RlRwI3R0yA_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://179.43.96.253:8000/play/a1ys/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 9:05 a.m.",
+    "hora": "9:05 a.m.",
+    "start": "2026-11-29T13:50:00Z",
+    "end": "2026-11-29T16:15:00Z",
+    "equipo1": "Sunderland",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CQFeTfHrtxqgr3VKWtTwfA_500x500.png",
+    "equipo2": "Tottenham Hotspur",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/k3Q_mKE98Dnohrcea0JFgQ_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -127,73 +139,14 @@
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 12:30 p.m.",
-    "hora": "12:30 p.m.",
-    "start": "2026-11-28T17:15:00Z",
-    "end": "2026-11-28T19:40:00Z",
-    "equipo1": "Ipswich Town",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/56vquJBk5U16Dng7txLXCw_500x500.png",
-    "equipo2": "Aston Villa",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/uyNNelfnFvCEnsLrUL-j2Q_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 12:30 p.m.",
-    "hora": "12:30 p.m.",
-    "start": "2026-11-28T17:15:00Z",
-    "end": "2026-11-28T19:40:00Z",
-    "equipo1": "Elche",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/uyyqqxLIYT_lQIXRyMI_RA_500x500.png",
-    "equipo2": "Atlético",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/pEqmA7CL-VRo4Llq3rwIPA_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://38.188.186.47:4000/play/a015/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 2:45 p.m.",
-    "hora": "2:45 p.m.",
-    "start": "2026-11-28T19:30:00Z",
-    "end": "2026-11-28T21:55:00Z",
-    "equipo1": "Inter",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/l2-icwsMhIvsbRw8AwC1yg_500x500.png",
-    "equipo2": "Genoa",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/85QkdgIOpAt-_EuQ9mKTPg_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-11-28T19:45:00Z",
-    "end": "2026-11-28T22:10:00Z",
-    "equipo1": "Real Madrid",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Th4fAVAZeCJWRcKoLW7koA_500x500.png",
-    "equipo2": "Deportivo Alavés",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/RUcTOeFcBc7q7uku1nR_iQ_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 10:15 a.m.",
+    "hora": "10:15 a.m.",
+    "start": "2026-11-29T15:00:00Z",
+    "end": "2026-11-29T17:25:00Z",
+    "equipo1": "RC Deportivo",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/24AIbS9gqrkm2oS_PKqKEw_500x500.png",
+    "equipo2": "Barcelona",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/paYnEE8hcrP96neHRNofhQ_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -219,14 +172,136 @@
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 3:00 p.m.",
+    "fecha": "29 de noviembre de 2026 | 11:30 a.m.",
+    "hora": "11:30 a.m.",
+    "start": "2026-11-29T16:15:00Z",
+    "end": "2026-11-29T18:40:00Z",
+    "equipo1": "Arsenal",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4us2nCgl6kgZc0t3hpW75Q_500x500.png",
+    "equipo2": "Manchester City",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/z44l-a0W1v5FmgPnemV6Xw_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 4",
+        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+      },
+      {
+        "nombre": "Opción 5",
+        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 12:00 p.m.",
+    "hora": "12:00 p.m.",
+    "start": "2026-11-29T16:45:00Z",
+    "end": "2026-11-29T19:10:00Z",
+    "equipo1": "Roma",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/BQdP4jUBFJfG7U_JBsFIMg_500x500.png",
+    "equipo2": "AC Monza",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/g2S0HUWrWZX9hwKC87W11Q_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 12:30 p.m.",
+    "hora": "12:30 p.m.",
+    "start": "2026-11-29T17:15:00Z",
+    "end": "2026-11-29T19:40:00Z",
+    "equipo1": "Celta",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/wpdhixHP_sloegfP0UlwAw_500x500.png",
+    "equipo2": "Villarreal",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WKH7Ak5cYD6Qm1EEqXzmVw_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 1:30 p.m.",
+    "hora": "1:30 p.m.",
+    "start": "2026-11-29T18:15:00Z",
+    "end": "2026-11-29T20:40:00Z",
+    "equipo1": "B. Dortmund",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/FZnTSH2rbHFos4BnlWAItw_500x500.png",
+    "equipo2": "B. Leverkusen",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/0zIcXiwD_JGY482DFC28Lw_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 2:45 p.m.",
+    "hora": "2:45 p.m.",
+    "start": "2026-11-29T19:30:00Z",
+    "end": "2026-11-29T21:55:00Z",
+    "equipo1": "Como",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/13phr148I8nZgDiw1df0dQ_500x500.png",
+    "equipo2": "Juventus",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Y5vu3UZBApWMe4i66MimpA_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
-    "start": "2026-11-28T19:45:00Z",
-    "end": "2026-11-28T22:10:00Z",
-    "equipo1": "Palmeiras",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/7spurne-xDt2p6C0imYYNA_500x500.png",
-    "equipo2": "Estudiantes La Plata",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nDfL4YLZSNWXZniXushVag_500x500.png",
+    "start": "2026-11-29T19:45:00Z",
+    "end": "2026-11-29T22:10:00Z",
+    "equipo1": "Real Sociedad",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/w8tb1aeBfVZIj9tZXf7eZg_500x500.png",
+    "equipo2": "Sevilla",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/hCTs5EX3WjCMC5Jl3QE4Rw_500x500.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://38.188.186.47:4000/play/a015/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de noviembre de 2026 | 6:30 p.m.",
+    "hora": "6:30 p.m.",
+    "start": "2026-11-29T23:15:00Z",
+    "end": "2026-11-30T01:40:00Z",
+    "equipo1": "Boca Juniors",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/JRPDcAEL-xBNBQNaGnEixQ_500x500.png",
+    "equipo2": "Gimnasia La Plata",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/RjY9F3KQksU2z_ce3iE7dQ_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -244,48 +319,35 @@
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 8:00 p.m.",
-    "hora": "8:00 p.m.",
-    "start": "2026-11-29T00:45:00Z",
-    "end": "2026-11-29T03:10:00Z",
-    "equipo1": "Instituto",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/6mtX2FSd3BSgeQGHtfp5IQ_500x500.png",
-    "equipo2": "River Plate",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/qG7B_3Am2edOOyQK_ACtAw_500x500.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://179.43.96.253:8000/play/a2d2/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "28 de noviembre de 2026 | 8:00 p.m.",
-    "hora": "8:00 p.m.",
-    "start": "2026-11-29T00:45:00Z",
-    "end": "2026-11-29T03:10:00Z",
-    "equipo1": "Atlas Guadalajara",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/pl3U9pi7AYOBuIDiyl7vTg_500x500.png",
-    "equipo2": "Toluca",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ycTgfmECsg0S-aVXCOPXcA_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 8:07 p.m.",
+    "hora": "8:07 p.m.",
+    "start": "2026-11-30T00:52:00Z",
+    "end": "2026-11-30T03:17:00Z",
+    "equipo1": "Chivas Guadalajara",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9le8bJW_PjNZYbuV3CO2Pg_500x500.png",
+    "equipo2": "Pachuca",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9dscoX8iYhzbjSNxXVp2gQ_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
         "stream": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-tudn?anvack=NVQrq6a3oZfdBzkefWT1rvdRCoj9XOyx"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "28 de noviembre de 2026 | 10:10 p.m.",
-    "hora": "10:10 p.m.",
-    "start": "2026-11-29T02:55:00Z",
-    "end": "2026-11-29T05:20:00Z",
-    "equipo1": "América",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QKZVogU66ByvZRqIAIVtmA_500x500.png",
-    "equipo2": "Monterrey",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/LXZ8fEgzf0_FwSyq15buPw_500x500.png",
+    "fecha": "29 de noviembre de 2026 | 10:00 p.m.",
+    "hora": "10:00 p.m.",
+    "start": "2026-11-30T02:45:00Z",
+    "end": "2026-11-30T05:10:00Z",
+    "equipo1": "Cruz Azul",
+    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/8_63_63.png",
+    "equipo2": "León",
+    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/l0iuHPBQ_500x500.png",
     "opciones": [
       {
         "nombre": "Opción 1",
