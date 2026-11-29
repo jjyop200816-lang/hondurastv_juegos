@@ -133,7 +133,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTU5NTE4MDczMTU6Y2RubGl2ZXR2LnR2OjkzNjE5NzhiYjM0MzUxMzkuYWVkZWU1MDU5OTc5MzQ4MmNlNDNlZTRhZmYwNDRmZjA5YjhkODU4MDEyY2UyOTVlNjMwY2JiNjQ1ZGUxZTY2ZA"
       }
     ],
     "estado": "programado"
@@ -195,7 +195,7 @@
       },
       {
         "nombre": "Opción 4",
-        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTU5NTE4MDczMTU6Y2RubGl2ZXR2LnR2OjkzNjE5NzhiYjM0MzUxMzkuYWVkZWU1MDU5OTc5MzQ4MmNlNDNlZTRhZmYwNDRmZjA5YjhkODU4MDEyY2UyOTVlNjMwY2JiNjQ1ZGUxZTY2ZA"
       },
       {
         "nombre": "Opción 5",
