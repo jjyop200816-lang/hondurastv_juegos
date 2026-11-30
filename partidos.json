@@ -11,7 +11,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYwNDE4MDQ3OTE6Y2RubGl2ZXR2LnR2OmU4ZjBiNjMzNGFjMzcwY2MuMWQxZDkyMjhiYjljODRkNjhiZTljZTFmNzBiYjE3M2JiNTZmMDBhZmI5YWJmNGNiYTQyZGQzOTc0NTRmMTk2YQ|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
       }
     ],
     "estado": "programado"
@@ -45,15 +45,15 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "http://179.43.96.253:8000/play/a2c3/index.m3u8"
+        "stream": "http://179.43.96.253:8000/play/a1ys/index.m3u8"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTYwMzI4MDgyMjQ6Y2RubGl2ZXR2LnR2OjQ5MDUzYjU1NzE2MjJjNDYuMmQ1NmVkNDNlYjkzYzk4MTA5NDAwZmE1YWVhYzZlYTBhMmYxN2JmMDQ0YTFjNWM3ZWVmMTg1NWM0MDU1ODU4Mg"
       }
     ],
     "estado": "programado"
