@@ -39,9 +39,9 @@
     "start": "2026-11-30T19:30:00Z",
     "end": "2026-11-30T21:55:00Z",
     "equipo1": "Cagliari",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/cagliari_500x500.png",
+    "logo1": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Cagliari_Calcio_1920.svg/1280px-Cagliari_Calcio_1920.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "equipo2": "Milan",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ac-milan_500x500.png",
+    "logo2": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "opciones": [
       {
         "nombre": "Opción 1",
