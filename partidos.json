@@ -4,14 +4,14 @@
     "hora": "12:00 p.m.",
     "start": "2026-12-01T16:45:00Z",
     "end": "2026-12-01T19:10:00Z",
-    "equipo1": "🇩🇪 Stuttgart",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Mb7ftPNxpqXK9QE8744byg_500x500.png",
-    "equipo2": "🇩🇪 Dynamo Dresden",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ZM5SzQpBqJZUjsOgP5dEtg_500x500.png",
+    "equipo1": "Stuttgart",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Dynamo Dresden",
+    "logo2": "https://flagcdn.com/w320/de.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/stuttgart-dresden-ch1.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
       }
     ],
     "estado": "programado"
@@ -21,14 +21,18 @@
     "hora": "2:45 p.m.",
     "start": "2026-12-01T19:30:00Z",
     "end": "2026-12-01T21:55:00Z",
-    "equipo1": "🇩🇪 Bayern München",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/-_cmntP5q_pHL7g5LfkRiw_500x500.png",
-    "equipo2": "🇩🇪 Hertha BSC",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/PQMb_rQTIwV-OOhkwHN3qA_500x500.png",
+    "equipo1": "Bayern München",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Hertha BSC",
+    "logo2": "https://flagcdn.com/w320/de.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/bayern-hertha-ch2.m3u8"
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
       }
     ],
     "estado": "programado"
@@ -38,30 +42,30 @@
     "hora": "3:00 p.m.",
     "start": "2026-12-01T19:45:00Z",
     "end": "2026-12-01T22:10:00Z",
-    "equipo1": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry City",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KHpmY4tIwqiutl8Cfl0MAw_500x500.png",
-    "equipo2": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich Town",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/56vquJBk5U16Dng7txLXCw_500x500.png",
+    "equipo1": "Coventry City",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Ipswich Town",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/coventry-ipswich-opt1.m3u8"
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/coventry-ipswich-opt2.m3u8"
+        "stream": "http://179.43.96.253:8000/play/a1ys/index.m3u8"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/coventry-ipswich-opt3.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
       },
       {
         "nombre": "Opción 4",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/coventry-ipswich-opt4.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdaznlaliga.html"
       },
       {
         "nombre": "Opción 5",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/coventry-ipswich-opt5.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
       }
     ],
     "estado": "programado"
@@ -71,14 +75,14 @@
     "hora": "3:00 p.m.",
     "start": "2026-12-01T19:45:00Z",
     "end": "2026-12-01T22:10:00Z",
-    "equipo1": "🇪🇸 Numancia",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/XEeVbq-lHYGC9MDKIDRAgg_500x500.png",
-    "equipo2": "🇪🇸 Athletic Club",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/WnwStUjLyaWfqWoT2gpX-w_500x500.png",
+    "equipo1": "Numancia",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Athletic Club",
+    "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/numancia-athletic-ch4.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdaznlaliga.html"
       }
     ],
     "estado": "programado"
@@ -88,22 +92,22 @@
     "hora": "3:00 p.m.",
     "start": "2026-12-01T19:45:00Z",
     "end": "2026-12-01T22:10:00Z",
-    "equipo1": "🇮🇹 Inter",
-    "logo1": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/l2-icwsMhIvsbRw8AwC1yg_500x500.png",
-    "equipo2": "🇮🇹 Genoa",
-    "logo2": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/85QkdgIOpAt-_EuQ9mKTPg_500x500.png",
+    "equipo1": "Inter",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Genoa",
+    "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/inter-genoa-opt1.m3u8"
+        "stream": "http://179.43.96.253:8000/play/a1ys/index.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/inter-genoa-opt2.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://stream.ejemplo-aleatorio.tv/live/inter-genoa-opt3.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
       }
     ],
     "estado": "programado"
