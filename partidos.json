@@ -279,11 +279,11 @@
       },
       {
         "nombre": "Opción 4",
-        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+        "stream": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
       },
       {
         "nombre": "Opción 5",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria92.html"
       }
     ],
     "estado": "programado"
