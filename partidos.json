@@ -11,7 +11,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria4.html"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYzMDI4MDU0ODE6Y2RubGl2ZXR2LnR2OmZkMGM5ODQwNDFjOWE4NDQuMWYzMGNlYjk3NTE5OTNkNzdlYTEwYjRiNTc1MTBhN2VhNjEwYjU4YTY3NzEwMzkxMTc0Y2Y0NDgzNTkwYzQ0OA|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
       }
     ],
     "estado": "programado"
@@ -28,7 +28,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://181.224.200.5:2277/play/aa07/index.m3u8"
+        "stream": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index_tyc24_1080.m3u8"
       }
     ],
     "estado": "programado"
@@ -45,7 +45,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYzMDI4MDU0ODE6Y2RubGl2ZXR2LnR2OmZkMGM5ODQwNDFjOWE4NDQuMWYzMGNlYjk3NTE5OTNkNzdlYTEwYjRiNTc1MTBhN2VhNjEwYjU4YTY3NzEwMzkxMTc0Y2Y0NDgzNTkwYzQ0OA|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
       }
     ],
     "estado": "programado"
