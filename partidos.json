@@ -1,30 +1,64 @@
 [
   {
-    "fecha": "3 de diciembre de 2026 | 8:00 a.m.",
-    "hora": "8:00 a.m.",
-    "start": "2026-12-03T12:45:00Z",
-    "end": "2026-12-03T14:55:00Z",
-    "equipo1": "Italia Sub 17",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Bélgica Sub 17",
-    "logo2": "https://flagcdn.com/w320/be.png",
+    "fecha": "4 de diciembre de 2026 | 12:30 p.m.",
+    "hora": "12:30 p.m.",
+    "start": "2026-12-04T17:15:00Z",
+    "end": "2026-12-04T19:25:00Z",
+    "equipo1": "Al-Nassr",
+    "logo1": "https://flagcdn.com/w320/sa.png",
+    "equipo2": "Al-Qadsiah FC",
+    "logo2": "https://flagcdn.com/w320/sa.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYzMDI4MDU0ODE6Y2RubGl2ZXR2LnR2OmZkMGM5ODQwNDFjOWE4NDQuMWYzMGNlYjk3NTE5OTNkNzdlYTEwYjRiNTc1MTBhN2VhNjEwYjU4YTY3NzEwMzkxMTc0Y2Y0NDgzNTkwYzQ0OA|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "3 de diciembre de 2026 | 9:00 a.m.",
-    "hora": "9:00 a.m.",
-    "start": "2026-12-03T13:45:00Z",
-    "end": "2026-12-03T15:55:00Z",
-    "equipo1": "Croacia Sub 17",
-    "logo1": "https://flagcdn.com/w320/hr.png",
-    "equipo2": "Argentina Sub 17",
-    "logo2": "https://flagcdn.com/w320/ar.png",
+    "fecha": "4 de diciembre de 2026 | 2:30 p.m.",
+    "hora": "2:30 p.m.",
+    "start": "2026-12-04T19:15:00Z",
+    "end": "2026-12-04T21:25:00Z",
+    "equipo1": "Bayern München",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Paderborn",
+    "logo2": "https://flagcdn.com/w320/de.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "4 de diciembre de 2026 | 2:45 p.m.",
+    "hora": "2:45 p.m.",
+    "start": "2026-12-04T19:30:00Z",
+    "end": "2026-12-04T21:40:00Z",
+    "equipo1": "Bologna",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Roma",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://tvsen6.aynaott.com/usa/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "4 de diciembre de 2026 | 2:45 p.m.",
+    "hora": "2:45 p.m.",
+    "start": "2026-12-04T19:30:00Z",
+    "end": "2026-12-04T21:40:00Z",
+    "equipo1": "Toulouse",
+    "logo1": "https://flagcdn.com/w320/fr.png",
+    "equipo2": "PSG",
+    "logo2": "https://flagcdn.com/w320/fr.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -34,85 +68,43 @@
     "estado": "programado"
   },
   {
-    "fecha": "3 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-03T14:45:00Z",
-    "end": "2026-12-03T16:55:00Z",
-    "equipo1": "Brasil Sub 17",
-    "logo1": "https://flagcdn.com/w320/br.png",
-    "equipo2": "Marruecos Sub 17",
-    "logo2": "https://flagcdn.com/w320/ma.png",
+    "fecha": "4 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-04T19:45:00Z",
+    "end": "2026-12-04T21:55:00Z",
+    "equipo1": "Deportivo Alavés",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Espanyol",
+    "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYzMDI4MDU0ODE6Y2RubGl2ZXR2LnR2OmZkMGM5ODQwNDFjOWE4NDQuMWYzMGNlYjk3NTE5OTNkNzdlYTEwYjRiNTc1MTBhN2VhNjEwYjU4YTY3NzEwMzkxMTc0Y2Y0NDgzNTkwYzQ0OA|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-tudn?anvack=NVQrq6a3oZfdBzkefWT1rvdRCoj9XOyx"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "3 de diciembre de 2026 | 3:00 p.m.",
+    "fecha": "4 de diciembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
-    "start": "2026-12-03T19:45:00Z",
-    "end": "2026-12-03T21:55:00Z",
-    "equipo1": "Tottenham Hotspur",
+    "start": "2026-12-04T19:45:00Z",
+    "end": "2026-12-04T21:55:00Z",
+    "equipo1": "Sheffield United",
     "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Fulham",
+    "equipo2": "West Ham",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "https://tvsen6.aynaott.com/usa/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "3 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-03T19:45:00Z",
-    "end": "2026-12-03T21:55:00Z",
-    "equipo1": "Juventus",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Sassuolo",
-    "logo2": "https://flagcdn.com/w320/it.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "3 de diciembre de 2026 | 10:00 p.m.",
-    "hora": "10:00 p.m.",
-    "start": "2026-12-04T02:45:00Z",
-    "end": "2026-12-04T04:55:00Z",
-    "equipo1": "Monterrey",
-    "logo1": "https://flagcdn.com/w320/mx.png",
-    "equipo2": "Chivas Guadalajara",
-    "logo2": "https://flagcdn.com/w320/mx.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-tudn?anvack=NVQrq6a3oZfdBzkefWT1rvdRCoj9XOyx"
+        "stream": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYzMDI4MDU0ODE6Y2RubGl2ZXR2LnR2OmZkMGM5ODQwNDFjOWE4NDQuMWYzMGNlYjk3NTE5OTNkNzdlYTEwYjRiNTc1MTBhN2VhNjEwYjU4YTY3NzEwMzkxMTc0Y2Y0NDgzNTkwYzQ0OA|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36"
       }
     ],
     "estado": "programado"
