@@ -196,7 +196,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://179.60.224.196:8000/play/a0fa/index.m3u8"
+        "stream": "https://edge2.candyshop.st/live3/tv401915289/index.m3u8?st=KgTb-oE4FxZReZazakdS1A&e=1796769029"
       }
     ],
     "estado": "programado"
