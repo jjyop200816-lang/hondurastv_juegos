@@ -27,11 +27,74 @@
             z-index: 9999;
         }
 
+        /* GUIRNALDA DE LUCES NAVIDEÑAS SUPERIOR */
+        .xmas-lights {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 0 8px;
+            pointer-events: none;
+            z-index: 9998;
+        }
+        .xmas-lights::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .bulb {
+            position: relative;
+            width: 9px;
+            height: 14px;
+            border-radius: 50% 50% 45% 45%;
+            margin-top: 6px;
+            animation: bulbGlow 1.6s infinite alternate;
+        }
+        .bulb::before {
+            content: "";
+            position: absolute;
+            top: -3px;
+            left: 2px;
+            width: 5px;
+            height: 4px;
+            background: #1e293b;
+            border-radius: 1px;
+        }
+        .bulb:nth-child(4n+1) { background: #ef4444; box-shadow: 0 3px 10px #ef4444; animation-delay: 0s; }
+        .bulb:nth-child(4n+2) { background: #22c55e; box-shadow: 0 3px 10px #22c55e; animation-delay: 0.4s; }
+        .bulb:nth-child(4n+3) { background: #facc15; box-shadow: 0 3px 10px #facc15; animation-delay: 0.8s; }
+        .bulb:nth-child(4n+4) { background: #38bdf8; box-shadow: 0 3px 10px #38bdf8; animation-delay: 1.2s; }
+
+        @keyframes bulbGlow {
+            0% { opacity: 0.45; transform: translateY(0) scale(0.95); }
+            100% { opacity: 1; transform: translateY(2px) scale(1.08); }
+        }
+
         .container { width: 100%; max-width: 480px; position: relative; z-index: 1; }
         
-        .header { text-align: center; margin-bottom: 24px; padding-top: 5px; }
+        .header { text-align: center; margin-bottom: 24px; padding-top: 16px; }
         .header h1 { font-size: 1.8rem; font-weight: 800; background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
         .header p { font-size: 0.9rem; color: #94a3b8; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; }
+        .xmas-tag {
+            display: inline-block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #fde68a;
+            background: rgba(220, 38, 38, 0.22);
+            border: 1px solid rgba(251, 191, 36, 0.35);
+            padding: 3px 10px;
+            border-radius: 999px;
+            letter-spacing: 1px;
+        }
         
         /* TARJETAS MODERNAS CON ESTILO OSCURO ELEGANTE */
         .card { 
@@ -93,10 +156,17 @@
 
 <canvas id="snow-canvas"></canvas>
 
+<div class="xmas-lights" aria-hidden="true">
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+</div>
+
 <div class="container">
     <div class="header">
         <h1>Liga Nacional</h1>
         <p>Jornada Actual</p>
+        <div class="xmas-tag">🎄 Especial Navideño ❄️</div>
     </div>
     <div id="matches-list">Cargando partidos...</div>
 </div>
@@ -114,7 +184,7 @@
             height = canvas.height = window.innerHeight;
         });
 
-        const totalFlakes = 45; // Ajusta entre 30 y 70 según rendimiento en celulares gama baja
+        const totalFlakes = 45;
         const flakes = Array.from({ length: totalFlakes }, () => ({
             x: Math.random() * width,
             y: Math.random() * height,
