@@ -1,11 +1,11 @@
 [
   {
-    "fecha": "Miércoles, 02 de dic | 8:00 p.m.",
-    "hora": "Miércoles, 02 dic - 8:00 p.m. EST",
-    "start": "2026-12-03T00:45:00Z",
-    "end": "2026-12-03T03:10:00Z",
-    "equipo1": "Lobos UPNFM",
-    "equipo2": "FC Motagua",
+    "fecha": "Miércoles, 09 de dic | 8:30 p.m.",
+    "hora": "Miércoles, 09 dic - 8:30 p.m. EST",
+    "start": "2026-12-10T01:15:00Z",
+    "end": "2026-12-10T03:40:00Z",
+    "equipo1": "Real España",
+    "equipo2": "CD Olimpia",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -22,11 +22,33 @@
     ]
   },
   {
-    "fecha": "Jueves, 03 de dic | 8:00 p.m.",
-    "hora": "Jueves, 03 dic - 8:00 p.m. EST",
-    "start": "2026-12-04T00:45:00Z",
-    "end": "2026-12-04T03:10:00Z",
-    "equipo1": "Estrella Roja",
+    "fecha": "Jueves, 10 de dic | 8:30 p.m.",
+    "hora": "Jueves, 10 dic - 8:30 p.m. EST",
+    "start": "2026-12-11T01:15:00Z",
+    "end": "2026-12-11T03:40:00Z",
+    "equipo1": "FC Motagua",
+    "equipo2": "CD Marathón",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "http://181.119.215.61:8000/play/a061/index.m3u8"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "http://177.10.184.60:8002/play/a00v/index.m3u8"
+      }
+    ]
+  },
+  {
+    "fecha": "Sábado, 12 de dic | 8:00 p.m.",
+    "hora": "Sábado, 12 dic - 8:00 p.m. EST",
+    "start": "2026-12-13T00:45:00Z",
+    "end": "2026-12-13T03:10:00Z",
+    "equipo1": "CD Olimpia",
     "equipo2": "Real España",
     "opciones": [
       {
@@ -44,34 +66,12 @@
     ]
   },
   {
-    "fecha": "Sábado, 05 de dic | 8:00 p.m.",
-    "hora": "Sábado, 05 dic - 8:00 p.m. EST",
-    "start": "2026-12-06T00:45:00Z",
-    "end": "2026-12-06T03:10:00Z",
-    "equipo1": "FC Motagua",
-    "equipo2": "Lobos UPNFM",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "http://181.119.215.61:8000/play/a061/index.m3u8"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "http://177.10.184.60:8002/play/a00v/index.m3u8"
-      }
-    ]
-  },
-  {
-    "fecha": "Domingo, 06 de dic | 6:15 p.m.",
-    "hora": "Domingo, 06 dic - 6:15 p.m. EST",
-    "start": "2026-12-06T23:00:00Z",
-    "end": "2026-12-07T01:25:00Z",
-    "equipo1": "Real España",
-    "equipo2": "Estrella Roja",
+    "fecha": "Domingo, 13 de dic | 4:00 p.m.",
+    "hora": "Domingo, 13 dic - 4:00 p.m. EST",
+    "start": "2026-12-13T20:45:00Z",
+    "end": "2026-12-13T23:10:00Z",
+    "equipo1": "CD Marathón",
+    "equipo2": "FC Motagua",
     "opciones": [
       {
         "nombre": "Opción 1",
