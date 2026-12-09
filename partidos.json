@@ -1,13 +1,13 @@
 [
   {
-    "fecha": "8 de diciembre de 2026 | 11:00 a.m.",
-    "hora": "11:00 a.m.",
-    "start": "2026-12-08T15:45:00Z",
-    "end": "2026-12-08T18:10:00Z",
-    "equipo1": "Al-Gharafa",
-    "logo1": "https://flagcdn.com/w320/qa.png",
-    "equipo2": "Al-Nassr",
-    "logo2": "https://flagcdn.com/w320/sa.png",
+    "fecha": "1 de diciembre de 2026 | 12:00 p.m.",
+    "hora": "12:00 p.m.",
+    "start": "2026-12-01T16:45:00Z",
+    "end": "2026-12-01T19:10:00Z",
+    "equipo1": "Palmeiras",
+    "logo1": "https://flagcdn.com/w320/br.png",
+    "equipo2": "Toluca",
+    "logo2": "https://flagcdn.com/w320/mx.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -17,14 +17,14 @@
     "estado": "programado"
   },
   {
-    "fecha": "8 de diciembre de 2026 | 12:45 p.m.",
+    "fecha": "1 de diciembre de 2026 | 12:45 p.m.",
     "hora": "12:45 p.m.",
-    "start": "2026-12-08T17:30:00Z",
-    "end": "2026-12-08T19:55:00Z",
-    "equipo1": "Villarreal",
+    "start": "2026-12-01T17:30:00Z",
+    "end": "2026-12-01T19:55:00Z",
+    "equipo1": "Real Betis",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Sabah",
-    "logo2": "https://flagcdn.com/w320/az.png",
+    "equipo2": "Como",
+    "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -34,14 +34,14 @@
     "estado": "programado"
   },
   {
-    "fecha": "8 de diciembre de 2026 | 12:45 p.m.",
+    "fecha": "1 de diciembre de 2026 | 12:45 p.m.",
     "hora": "12:45 p.m.",
-    "start": "2026-12-08T17:30:00Z",
-    "end": "2026-12-08T19:55:00Z",
-    "equipo1": "Viking Stavanger",
-    "logo1": "https://flagcdn.com/w320/no.png",
-    "equipo2": "Feyenoord",
-    "logo2": "https://flagcdn.com/w320/nl.png",
+    "start": "2026-12-01T17:30:00Z",
+    "end": "2026-12-01T19:55:00Z",
+    "equipo1": "Slovan Bratislava",
+    "logo1": "https://flagcdn.com/w320/sk.png",
+    "equipo2": "Shakhtar Donetsk",
+    "logo2": "https://flagcdn.com/w320/ua.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -51,14 +51,149 @@
     "estado": "programado"
   },
   {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Barcelona",
+    "fecha": "1 de diciembre de 2026 | 2:00 p.m.",
+    "hora": "2:00 p.m.",
+    "start": "2026-12-01T18:45:00Z",
+    "end": "2026-12-01T21:10:00Z",
+    "equipo1": "Rayo Vallecano",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Manchester City",
-    "logo2": "https://flagcdn.com/w320/gb.png",
+    "equipo2": "Athletic Club",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "PSV",
+    "logo1": "https://flagcdn.com/w320/nl.png",
+    "equipo2": "Atlético",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "Liverpool",
+    "logo1": "https://flagcdn.com/w320/gb.png",
+    "equipo2": "Porto",
+    "logo2": "https://flagcdn.com/w320/pt.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn3.html"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "http://181.224.255.210:8001/play/a0m5/index.m3u8"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "B. Dortmund",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Inter",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://edge.candyshop.st/live3/tv401915371/index.m3u8?st=eBYP1g7qAZpxFC2E4CiqiA&e=1796769037"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "http://181.224.200.5:2277/play/a02c/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "Lens",
+    "logo1": "https://flagcdn.com/w320/fr.png",
+    "equipo2": "FK Bodo Glimt",
+    "logo2": "https://flagcdn.com/w320/no.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://edge2.candyshop.st/live3/tv401915289/index.m3u8?st=KgTb-oE4FxZReZazakdS1A&e=1796769029"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "LASK",
+    "logo1": "https://flagcdn.com/w320/at.png",
+    "equipo2": "Fenerbahçe",
+    "logo2": "https://flagcdn.com/w320/tr.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://181.78.12.119:16123/play/ch16/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "Stuttgart",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Lille",
+    "logo2": "https://flagcdn.com/w320/fr.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria3.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-01T19:45:00Z",
+    "end": "2026-12-01T22:10:00Z",
+    "equipo1": "Arsenal",
+    "logo1": "https://flagcdn.com/w320/gb.png",
+    "equipo2": "Real Madrid",
+    "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -66,11 +201,11 @@
       },
       {
         "nombre": "Opción 2",
-        "stream": "http://181.224.200.5:2277/play/a02c/index.m3u8"
+        "stream": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-unimas?anvack=NVQrq6a3oZfdBzkefWT1rvdRCoj9XOyx"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-unimas?anvack=NVQrq6a3oZfdBzkefWT1rvdRCoj9XOyx"
+        "stream": "http://181.224.200.5:2277/play/a02c/index.m3u8"
       },
       {
         "nombre": "Opción 4",
@@ -84,119 +219,18 @@
     "estado": "programado"
   },
   {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Aston Villa",
-    "logo1": "https://flagcdn.com/w320/gb.png",
-    "equipo2": "PSG",
-    "logo2": "https://flagcdn.com/w320/fr.png",
+    "fecha": "1 de diciembre de 2026 | 9:00 p.m.",
+    "hora": "9:00 p.m.",
+    "start": "2026-12-02T01:45:00Z",
+    "end": "2026-12-02T04:10:00Z",
+    "equipo1": "LD Alajuelense",
+    "logo1": "https://flagcdn.com/w320/cr.png",
+    "equipo2": "Deportivo Saprissa",
+    "logo2": "https://flagcdn.com/w320/cr.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Bayern München",
-    "logo1": "https://flagcdn.com/w320/de.png",
-    "equipo2": "Slavia Praha",
-    "logo2": "https://flagcdn.com/w320/cz.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Roma",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Sporting CP",
-    "logo2": "https://flagcdn.com/w320/pt.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn3.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Napoli",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Club Brugge",
-    "logo2": "https://flagcdn.com/w320/be.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "Manchester United",
-    "logo1": "https://flagcdn.com/w320/gb.png",
-    "equipo2": "RB Leipzig",
-    "logo2": "https://flagcdn.com/w320/de.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://181.224.255.210:8001/play/a0m5/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://edge.candyshop.st/live3/tv401915371/index.m3u8?st=eBYP1g7qAZpxFC2E4CiqiA&e=1796769037"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria3.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "8 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-08T19:45:00Z",
-    "end": "2026-12-08T22:10:00Z",
-    "equipo1": "AEK Athens",
-    "logo1": "https://flagcdn.com/w320/gr.png",
-    "equipo2": "Galatasaray SK",
-    "logo2": "https://flagcdn.com/w320/tr.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://edge2.candyshop.st/live3/tv401915289/index.m3u8?st=KgTb-oE4FxZReZazakdS1A&e=1796769029"
+        "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_4/index.m3u8"
       }
     ],
     "estado": "programado"
