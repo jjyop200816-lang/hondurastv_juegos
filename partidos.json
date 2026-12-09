@@ -163,7 +163,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream-random-109.example.org/live/stuttgart-lille-h2w9c.m3u8"
+        "stream": "http://181.224.200.5:2277/play/a02h/index.m3u8"
       }
     ],
     "estado": "programado"
