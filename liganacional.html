@@ -13,8 +13,21 @@
             display: flex; 
             justify-content: center; 
             min-height: 100vh;
+            overflow-x: hidden;
         }
-        .container { width: 100%; max-width: 480px; }
+
+        /* CAPA DE NIEVE ENCIMA SIN BLOQUEAR CLICS */
+        #snow-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .container { width: 100%; max-width: 480px; position: relative; z-index: 1; }
         
         .header { text-align: center; margin-bottom: 24px; padding-top: 5px; }
         .header h1 { font-size: 1.8rem; font-weight: 800; background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
@@ -78,6 +91,8 @@
 </head>
 <body>
 
+<canvas id="snow-canvas"></canvas>
+
 <div class="container">
     <div class="header">
         <h1>Liga Nacional</h1>
@@ -87,6 +102,52 @@
 </div>
 
 <script>
+    // EFECTO DE NIEVE LIGERO PARA WEBVIEW
+    (function() {
+        const canvas = document.getElementById('snow-canvas');
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        const totalFlakes = 45; // Ajusta entre 30 y 70 según rendimiento en celulares gama baja
+        const flakes = Array.from({ length: totalFlakes }, () => ({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: Math.random() * 2.4 + 1,
+            speedY: Math.random() * 0.9 + 0.4,
+            speedX: (Math.random() - 0.5) * 0.6,
+            opacity: Math.random() * 0.6 + 0.25
+        }));
+
+        function drawSnow() {
+            ctx.clearRect(0, 0, width, height);
+            for (const f of flakes) {
+                ctx.beginPath();
+                ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+                ctx.fill();
+
+                f.y += f.speedY;
+                f.x += f.speedX + Math.sin(f.y * 0.015) * 0.25;
+
+                if (f.y > height + 5) {
+                    f.y = -5;
+                    f.x = Math.random() * width;
+                }
+                if (f.x > width + 5) f.x = -5;
+                if (f.x < -5) f.x = width + 5;
+            }
+            requestAnimationFrame(drawSnow);
+        }
+
+        drawSnow();
+    })();
+
     // DICCIONARIO ACTUALIZADO (Motagua corregido y logos optimizados)
     const escudosEquipos = {
         "CD Olimpia": "https://escudosfc.com.br/images/olimpia_hon.png",
