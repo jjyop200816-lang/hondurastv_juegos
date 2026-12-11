@@ -244,7 +244,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://181.119.215.61:8000/play/a05f/index.m3u8"
+        "stream": "http://181.119.215.61:8000/play/a088/index.m3u8"
       }
     ],
     "estado": "programado"
