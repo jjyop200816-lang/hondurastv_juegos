@@ -1,101 +1,105 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DAZN 1 Spain - Reproductor</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body, html {
-            width: 100%;
-            height: 100%;
-            background-color: #000;
-            overflow: hidden;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .container {
-            position: relative;
-            width: 100%;
-            max-width: 900px;
-            aspect-ratio: 16 / 9;
-            max-height: 85vh;
-            overflow: hidden;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.7);
-            background-color: #000;
-        }
-        .container iframe {
-            position: absolute;
-            top: -45%; /* Desplazamiento mayor hacia arriba para centrar la transmisión perfectamente */
-            left: 0;
-            width: 100%;
-            height: 200%; 
-            border: none;
-        }
-        /* Ajuste cuando está en pantalla completa */
-        .container:fullscreen {
-            max-width: 100%;
-            max-height: 100%;
-            width: 100vw;
-            height: 100vh;
-            border-radius: 0;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>Stream Player</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    overscroll-behavior: none;
+}
+
+body {
+    position: fixed;
+    inset: 0;
+}
+
+#player {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+    contain: strict;
+}
+
+#stream {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    background: #000;
+}
+</style>
 </head>
+
 <body>
 
-    <div class="container" id="playerContainer">
-        <iframe 
-            src="https://zlive.st/embed/dazn-1-spain-backup" 
-            sandbox="allow-scripts allow-same-origin allow-presentation allow-autoplay allow-forms"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
-            allowfullscreen
-            loading="lazy">
-        </iframe>
-    </div>
+<div id="player">
+    <iframe
+        id="stream"
+        src="https://livelive24.com/live24tv.html?id=DAZN1ES"
+        title="Stream Player"
+        allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+        allowfullscreen
+        webkitallowfullscreen
+        mozallowfullscreen
+        scrolling="no"
+        frameborder="0"
+        sandbox="allow-scripts allow-same-origin allow-forms">
+    </iframe>
+</div>
 
-    <script>
-        const container = document.getElementById('playerContainer');
-        let lastTap = 0;
+<script>
+(function () {
+    "use strict";
 
-        function toggleFullscreen() {
-            if (!document.fullscreenElement) {
-                if (container.requestFullscreen) {
-                    container.requestFullscreen();
-                } else if (container.webkitRequestFullscreen) {
-                    container.webkitRequestFullscreen();
-                } else if (container.msRequestFullscreen) {
-                    container.msRequestFullscreen();
-                }
-            } else {
-                if (document.exitFullscreen) {
-                    document.exitFullscreen();
-                }
-            }
+    const player = document.getElementById("player");
+    const stream = document.getElementById("stream");
+
+    let closed = false;
+
+    // Evita desplazamientos accidentales.
+    document.addEventListener("touchmove", function(e) {
+        e.preventDefault();
+    }, { passive: false });
+
+    // Limpieza del reproductor al abandonar la pantalla.
+    function closePlayer() {
+        if (closed) return;
+        closed = true;
+
+        if (stream) {
+            stream.src = "about:blank";
+            stream.remove();
         }
 
-        // Doble clic sobre el contenedor para pantalla completa
-        container.addEventListener('dblclick', function(e) {
-            toggleFullscreen();
-        });
+        if (player) {
+            player.replaceChildren();
+        }
+    }
 
-        // Doble toque rápido en móvil sobre el contenedor
-        container.addEventListener('touchend', function(e) {
-            const currentTime = new Date().getTime();
-            const tapLength = currentTime - lastTap;
-            if (tapLength < 300 && tapLength > 0) {
-                toggleFullscreen();
-                e.preventDefault();
-            }
-            lastTap = currentTime;
-        });
-    </script>
+    window.addEventListener("pagehide", closePlayer);
+    window.addEventListener("unload", closePlayer);
+
+})();
+</script>
 
 </body>
 </html>
