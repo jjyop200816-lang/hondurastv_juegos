@@ -14,7 +14,7 @@
         "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
       }
     ],
-    "estado": "programado"
+    "estado": "finalizado"
   },
   {
     "fecha": "11 de diciembre de 2026 | 3:00 p.m.",
@@ -31,7 +31,7 @@
         "stream": "http://181.78.12.119:16123/play/ch20/index.m3u8"
       }
     ],
-    "estado": "programado"
+    "estado": "finalizado"
   },
   {
     "fecha": "11 de diciembre de 2026 | 3:00 p.m.",
@@ -56,6 +56,31 @@
         "stream": "http://38.188.186.47:4000/play/a015/index.m3u8"
       }
     ],
-    "estado": "programado"
+    "estado": "finalizado"
+  },
+  {
+    "fecha": "11 de diciembre de 2026 | 7:45 p.m.",
+    "hora": "7:45 p.m.",
+    "start": "2026-12-12T00:45:00Z",
+    "end": "2026-12-12T03:45:00Z",
+    "equipo1": "Tyson Fury",
+    "logo1": "https://flagcdn.com/w320/gb.png",
+    "equipo2": "Anthony Joshua",
+    "logo2": "https://flagcdn.com/w320/gb.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://woolweave.s3.eu-central-1.amazonaws.com/lakers.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://creamyoreo.space/live/live.m3u8"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
+      }
+    ],
+    "estado": "en_vivo"
   }
 ]
