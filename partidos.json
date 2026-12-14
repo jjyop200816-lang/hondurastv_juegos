@@ -78,7 +78,7 @@
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria3.html"
+        "stream": "http://186.33.57.100:8000/play/a2o3/index.m3u8"
       }
     ],
     "estado": "programado"
