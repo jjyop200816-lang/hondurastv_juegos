@@ -1,71 +1,29 @@
 [
   {
-    "fecha": "14 de diciembre de 2026 | 12:30 p.m.",
-    "hora": "12:30 p.m.",
-    "start": "2026-12-14T17:15:00Z",
-    "end": "2026-12-14T19:45:00Z",
-    "equipo1": "Atalanta",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Genoa",
-    "logo2": "https://flagcdn.com/w320/it.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zuniverso.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "14 de diciembre de 2026 | 2:45 p.m.",
-    "hora": "2:45 p.m.",
-    "start": "2026-12-14T19:30:00Z",
-    "end": "2026-12-14T22:00:00Z",
-    "equipo1": "Juventus",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "AC Monza",
-    "logo2": "https://flagcdn.com/w320/it.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "14 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-14T19:45:00Z",
-    "end": "2026-12-14T22:15:00Z",
-    "equipo1": "Hull City",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Tottenham Hotspur",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn2.html"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "14 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-14T19:45:00Z",
-    "end": "2026-12-14T22:15:00Z",
-    "equipo1": "Espanyol",
+    "fecha": "15 de diciembre de 2026 | 1:00 p.m.",
+    "hora": "1:00 p.m.",
+    "start": "2026-12-15T17:45:00Z",
+    "end": "2026-12-15T20:15:00Z",
+    "equipo1": "Zamora CF",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Celta",
+    "equipo2": "Real Betis",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream1.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "15 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-15T19:45:00Z",
+    "end": "2026-12-15T22:15:00Z",
+    "equipo1": "Real Zaragoza",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Barcelona",
     "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
@@ -74,11 +32,82 @@
       },
       {
         "nombre": "Opción 2",
-        "stream": "http://38.188.186.47:4000/play/a015/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream2.html"
       },
       {
         "nombre": "Opción 3",
-        "stream": "http://186.33.57.100:8000/play/a2o3/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream3.html"
+      },
+      {
+        "nombre": "Opción 4",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream4.html"
+      },
+      {
+        "nombre": "Opción 5",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream5.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "15 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-15T19:45:00Z",
+    "end": "2026-12-15T22:15:00Z",
+    "equipo1": "FC Cartagena",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Sevilla",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream6.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "15 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-15T19:45:00Z",
+    "end": "2026-12-15T22:15:00Z",
+    "equipo1": "Antequera CF",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Villarreal",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream7.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "15 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-15T19:45:00Z",
+    "end": "2026-12-15T22:15:00Z",
+    "equipo1": "Manchester City",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Bradford City",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream8.html"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream9.html"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream10.html"
+      },
+      {
+        "nombre": "Opción 4",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zstream11.html"
       }
     ],
     "estado": "programado"
