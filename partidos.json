@@ -129,15 +129,15 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://pullws-ai.yiom1.com/sport/202_6138679_1/playlist.m3u8?wsSecret=5425a5c268bfc3df7d3ef050eb6f106d&wsABSTime=6B26E015"
+        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://pullws-ai.yiom1.com/sport/202_6138674_1/playlist.m3u8?wsSecret=343fd3f442e8b4e03d61272465dfc2b5&wsABSTime=6B26E015"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn2.html"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+        "stream": "https://acceso.mediosdecostarica.com:3547/hybrid/play.m3u8"
       }
     ],
     "estado": "programado"
