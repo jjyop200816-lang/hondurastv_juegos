@@ -3,7 +3,7 @@
     "fecha": "16 de diciembre de 2026 | 11:00 a.m.",
     "hora": "11:00 a.m.",
     "start": "2026-12-16T15:45:00Z",
-    "end": "2026-12-16T18:10:00Z",
+    "end": "2026-12-16T18:20:00Z",
     "equipo1": "Al-Fayha",
     "logo1": "https://flagcdn.com/w320/sa.png",
     "equipo2": "Al-Nassr",
@@ -11,7 +11,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zfoxdeportes.html"
       }
     ],
     "estado": "programado"
@@ -20,7 +20,7 @@
     "fecha": "16 de diciembre de 2026 | 11:00 a.m.",
     "hora": "11:00 a.m.",
     "start": "2026-12-16T15:45:00Z",
-    "end": "2026-12-16T18:10:00Z",
+    "end": "2026-12-16T18:20:00Z",
     "equipo1": "PSG",
     "logo1": "https://flagcdn.com/w320/fr.png",
     "equipo2": "Mamelodi Sundowns",
@@ -28,7 +28,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
       }
     ],
     "estado": "programado"
@@ -37,7 +37,7 @@
     "fecha": "16 de diciembre de 2026 | 1:00 p.m.",
     "hora": "1:00 p.m.",
     "start": "2026-12-16T17:45:00Z",
-    "end": "2026-12-16T20:10:00Z",
+    "end": "2026-12-16T20:20:00Z",
     "equipo1": "Reus FC Reddis",
     "logo1": "https://flagcdn.com/w320/es.png",
     "equipo2": "Real Sociedad",
@@ -45,11 +45,11 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
       }
     ],
     "estado": "programado"
@@ -58,11 +58,28 @@
     "fecha": "16 de diciembre de 2026 | 1:00 p.m.",
     "hora": "1:00 p.m.",
     "start": "2026-12-16T17:45:00Z",
-    "end": "2026-12-16T20:10:00Z",
+    "end": "2026-12-16T20:20:00Z",
     "equipo1": "Girona",
     "logo1": "https://flagcdn.com/w320/es.png",
     "equipo2": "Deportivo Alavés",
     "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "16 de diciembre de 2026 | 2:30 p.m.",
+    "hora": "2:30 p.m.",
+    "start": "2026-12-16T19:15:00Z",
+    "end": "2026-12-16T21:50:00Z",
+    "equipo1": "Crystal Palace",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Sunderland",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -72,17 +89,29 @@
     "estado": "programado"
   },
   {
-    "fecha": "16 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-16T19:15:00Z",
-    "end": "2026-12-16T21:40:00Z",
-    "equipo1": "Crystal Palace",
+    "fecha": "16 de diciembre de 2026 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2026-12-16T19:45:00Z",
+    "end": "2026-12-16T22:20:00Z",
+    "equipo1": "Liverpool",
     "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Sunderland",
+    "equipo2": "AFC Bournemouth",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
+      },
+      {
+        "nombre": "Opción 3",
+        "stream": "https://pulltx.klmysrmyy.com/live/hd-en-6Mxk3sPmgbQSfpsUKg.m3u8?txSecret=1750d98728c00e6f2ccf5114b7520b4a&txTime=6B26E2A9"
+      },
+      {
+        "nombre": "Opción 4",
         "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
       }
     ],
@@ -92,52 +121,23 @@
     "fecha": "16 de diciembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
     "start": "2026-12-16T19:45:00Z",
-    "end": "2026-12-16T22:10:00Z",
-    "equipo1": "Liverpool",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "AFC Bournemouth",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "https://pullws-ai.yiom1.com/sport/202_6138679_1/playlist.m3u8?wsSecret=5425a5c268bfc3df7d3ef050eb6f106d&wsABSTime=6B26E015"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "16 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-16T19:45:00Z",
-    "end": "2026-12-16T22:10:00Z",
+    "end": "2026-12-16T22:20:00Z",
     "equipo1": "Arosa",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Atlético",
+    "equipo2": "Atlético Madrid",
     "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://pullws-ai.yiom1.com/sport/202_6138674_1/playlist.m3u8?wsSecret=343fd3f442e8b4e03d61272465dfc2b5&wsABSTime=6B26E015"
+        "stream": "https://pullws-ai.yiom1.com/sport/202_6138679_1/playlist.m3u8?wsSecret=5425a5c268bfc3df7d3ef050eb6f106d&wsABSTime=6B26E015"
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://pulltx.klmysrmyy.com/live/hd-en-6Mxk3sPmgbQSfpsUKg.m3u8?txSecret=1750d98728c00e6f2ccf5114b7520b4a&txTime=6B26E2A9"
+        "stream": "https://pullws-ai.yiom1.com/sport/202_6138674_1/playlist.m3u8?wsSecret=343fd3f442e8b4e03d61272465dfc2b5&wsABSTime=6B26E015"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
       }
     ],
     "estado": "programado"
@@ -146,7 +146,7 @@
     "fecha": "16 de diciembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
     "start": "2026-12-16T19:45:00Z",
-    "end": "2026-12-16T22:10:00Z",
+    "end": "2026-12-16T22:20:00Z",
     "equipo1": "UE Sant Andreu",
     "logo1": "https://flagcdn.com/w320/es.png",
     "equipo2": "Valencia",
@@ -163,7 +163,7 @@
     "fecha": "16 de diciembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
     "start": "2026-12-16T19:45:00Z",
-    "end": "2026-12-16T22:10:00Z",
+    "end": "2026-12-16T22:20:00Z",
     "equipo1": "Napoli",
     "logo1": "https://flagcdn.com/w320/it.png",
     "equipo2": "Fiorentina",
@@ -171,7 +171,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
       }
     ],
     "estado": "programado"
@@ -180,7 +180,7 @@
     "fecha": "16 de diciembre de 2026 | 9:00 p.m.",
     "hora": "9:00 p.m.",
     "start": "2026-12-17T01:45:00Z",
-    "end": "2026-12-17T04:10:00Z",
+    "end": "2026-12-17T04:20:00Z",
     "equipo1": "LD Alajuelense",
     "logo1": "https://flagcdn.com/w320/cr.png",
     "equipo2": "CS Cartaginés",
@@ -188,7 +188,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria3.html"
       }
     ],
     "estado": "programado"
