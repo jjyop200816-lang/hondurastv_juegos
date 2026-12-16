@@ -187,8 +187,8 @@
     "logo2": "https://flagcdn.com/w320/cr.png",
     "opciones": [
       {
-        "nombre": "Opción 1",
-        "stream": "https://acceso.mediosdecostarica.com:3547/hybrid/play.m3u8"
+        "nombre": "aplazado",
+        "stream": "aplazado"
       }
     ],
     "estado": "programado"
