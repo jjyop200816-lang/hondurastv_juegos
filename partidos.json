@@ -45,7 +45,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://181.78.211.244:8005/play/a08w/index.m3u8"
+        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
       },
       {
         "nombre": "Opción 2",
