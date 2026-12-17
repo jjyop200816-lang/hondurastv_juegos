@@ -188,7 +188,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
+        "stream": "http://186.33.57.100:8000/play/a2on/index.m3u8"
       }
     ],
     "estado": "programado"
