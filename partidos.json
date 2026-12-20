@@ -1,190 +1,12 @@
 [
   {
-    "fecha": "19 de diciembre de 2026 | 7:30 a.m.",
-    "hora": "7:30 a.m.",
-    "start": "2026-12-19T12:10:00Z",
-    "end": "2026-12-19T14:40:00Z",
-    "equipo1": "Brentford",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Newcastle",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 7:30 a.m.",
-    "hora": "7:30 a.m.",
-    "start": "2026-12-19T12:10:00Z",
-    "end": "2026-12-19T14:40:00Z",
-    "equipo1": "Birmingham City",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "West Ham",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 8:00 a.m.",
-    "hora": "8:00 a.m.",
-    "start": "2026-12-19T12:40:00Z",
-    "end": "2026-12-19T15:10:00Z",
-    "equipo1": "Sevilla",
-    "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Racing",
-    "logo2": "https://flagcdn.com/w320/es.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 9:30 a.m.",
-    "hora": "9:30 a.m.",
-    "start": "2026-12-19T14:10:00Z",
-    "end": "2026-12-19T16:40:00Z",
-    "equipo1": "B. Leverkusen",
-    "logo1": "https://flagcdn.com/w320/de.png",
-    "equipo2": "Eintracht Frankfurt",
-    "logo2": "https://flagcdn.com/w320/de.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-19T14:40:00Z",
-    "end": "2026-12-19T17:10:00Z",
-    "equipo1": "AFC Bournemouth",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Coventry City",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-19T14:40:00Z",
-    "end": "2026-12-19T17:10:00Z",
-    "equipo1": "Leeds United",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Fulham",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-19T14:40:00Z",
-    "end": "2026-12-19T17:10:00Z",
-    "equipo1": "Manchester City",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Hull City",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-19T14:40:00Z",
-    "end": "2026-12-19T17:10:00Z",
-    "equipo1": "Norwich City",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Wolves",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:00 a.m.",
-    "hora": "10:00 a.m.",
-    "start": "2026-12-19T14:40:00Z",
-    "end": "2026-12-19T17:10:00Z",
-    "equipo1": "Southampton",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Blackburn Rovers",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 10:15 a.m.",
-    "hora": "10:15 a.m.",
-    "start": "2026-12-19T14:55:00Z",
-    "end": "2026-12-19T17:25:00Z",
-    "equipo1": "Valencia",
-    "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Espanyol",
-    "logo2": "https://flagcdn.com/w320/es.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 12:00 p.m.",
-    "hora": "12:00 p.m.",
-    "start": "2026-12-19T16:40:00Z",
-    "end": "2026-12-19T19:10:00Z",
-    "equipo1": "Milan",
+    "fecha": "20 de diciembre de 2026 | 6:30 a.m.",
+    "hora": "6:30 a.m.",
+    "start": "2026-12-20T11:15:00Z",
+    "end": "2026-12-20T13:40:00Z",
+    "equipo1": "Fiorentina",
     "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Como",
+    "equipo2": "Bologna",
     "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
       {
@@ -195,13 +17,166 @@
     "estado": "programado"
   },
   {
-    "fecha": "19 de diciembre de 2026 | 12:30 p.m.",
-    "hora": "12:30 p.m.",
-    "start": "2026-12-19T17:10:00Z",
-    "end": "2026-12-19T19:40:00Z",
-    "equipo1": "Liverpool",
+    "fecha": "20 de diciembre de 2026 | 8:00 a.m.",
+    "hora": "8:00 a.m.",
+    "start": "2026-12-20T12:45:00Z",
+    "end": "2026-12-20T15:10:00Z",
+    "equipo1": "Rayo Vallecano",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Málaga",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2026-12-20T13:45:00Z",
+    "end": "2026-12-20T16:10:00Z",
+    "equipo1": "Brighton & Hove Albion",
     "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Tottenham Hotspur",
+    "equipo2": "Ipswich Town",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2026-12-20T13:45:00Z",
+    "end": "2026-12-20T16:10:00Z",
+    "equipo1": "Nottingham Forest",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Everton",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2026-12-20T13:45:00Z",
+    "end": "2026-12-20T16:10:00Z",
+    "equipo1": "Sunderland",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Crystal Palace",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2026-12-20T13:45:00Z",
+    "end": "2026-12-20T16:10:00Z",
+    "equipo1": "Venezia",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Monza",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2026-12-20T13:45:00Z",
+    "end": "2026-12-20T16:10:00Z",
+    "equipo1": "Torino",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Cagliari",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 9:30 a.m.",
+    "hora": "9:30 a.m.",
+    "start": "2026-12-20T14:15:00Z",
+    "end": "2026-12-20T16:40:00Z",
+    "equipo1": "SC Freiburg",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Stuttgart",
+    "logo2": "https://flagcdn.com/w320/de.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 10:15 a.m.",
+    "hora": "10:15 a.m.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-20T17:25:00Z",
+    "equipo1": "Celta",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Atlético",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 11:00 a.m.",
+    "hora": "11:00 a.m.",
+    "start": "2026-12-20T15:45:00Z",
+    "end": "2026-12-20T18:10:00Z",
+    "equipo1": "Al-Nassr",
+    "logo1": "https://flagcdn.com/w320/sa.png",
+    "equipo2": "Al-Kholood",
+    "logo2": "https://flagcdn.com/w320/sa.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/TNT_SPORTS/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 11:30 a.m.",
+    "hora": "11:30 a.m.",
+    "start": "2026-12-20T16:15:00Z",
+    "end": "2026-12-20T18:40:00Z",
+    "equipo1": "Arsenal",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Manchester United",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
@@ -219,36 +194,108 @@
       {
         "nombre": "Opción 4",
         "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+      },
+      {
+        "nombre": "Opción 5",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "19 de diciembre de 2026 | 12:30 p.m.",
+    "fecha": "20 de diciembre de 2026 | 11:30 a.m.",
+    "hora": "11:30 a.m.",
+    "start": "2026-12-20T16:15:00Z",
+    "end": "2026-12-20T18:40:00Z",
+    "equipo1": "Union Berlin",
+    "logo1": "https://flagcdn.com/w320/de.png",
+    "equipo2": "Hoffenheim",
+    "logo2": "https://flagcdn.com/w320/de.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://181.119.215.61:8000/play/a07q/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 12:00 p.m.",
+    "hora": "12:00 p.m.",
+    "start": "2026-12-20T16:45:00Z",
+    "end": "2026-12-20T19:10:00Z",
+    "equipo1": "Genoa",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Udinese",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 12:30 p.m.",
     "hora": "12:30 p.m.",
-    "start": "2026-12-19T17:10:00Z",
-    "end": "2026-12-19T19:40:00Z",
-    "equipo1": "Osasuna",
+    "start": "2026-12-20T17:15:00Z",
+    "end": "2026-12-20T19:40:00Z",
+    "equipo1": "Deportivo Alavés",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Villarreal",
+    "equipo2": "Elche",
     "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespndeportes.html"
+        "stream": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "19 de diciembre de 2026 | 12:30 p.m.",
+    "fecha": "20 de diciembre de 2026 | 12:30 p.m.",
     "hora": "12:30 p.m.",
-    "start": "2026-12-19T17:10:00Z",
-    "end": "2026-12-19T19:40:00Z",
-    "equipo1": "RB Leipzig",
+    "start": "2026-12-20T17:15:00Z",
+    "end": "2026-12-20T19:40:00Z",
+    "equipo1": "Getafe",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Levante",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 1:30 p.m.",
+    "hora": "1:30 p.m.",
+    "start": "2026-12-20T18:15:00Z",
+    "end": "2026-12-20T20:40:00Z",
+    "equipo1": "Schalke 04",
     "logo1": "https://flagcdn.com/w320/de.png",
-    "equipo2": "B. Dortmund",
+    "equipo2": "B. Mönchengladbach",
     "logo2": "https://flagcdn.com/w320/de.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 2:45 p.m.",
+    "hora": "2:45 p.m.",
+    "start": "2026-12-20T19:30:00Z",
+    "end": "2026-12-20T21:55:00Z",
+    "equipo1": "Atalanta",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Napoli",
+    "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -258,34 +305,13 @@
     "estado": "programado"
   },
   {
-    "fecha": "19 de diciembre de 2026 | 2:45 p.m.",
-    "hora": "2:45 p.m.",
-    "start": "2026-12-19T19:25:00Z",
-    "end": "2026-12-19T21:55:00Z",
-    "equipo1": "Roma",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Juventus",
-    "logo2": "https://flagcdn.com/w320/it.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2F7f3Wv6f7QEKfQna22jHqLQ%2Fmaster.m3u8&imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&app_version=0.0.0&height=1080&ip_addr=195.179.200.80&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "19 de diciembre de 2026 | 3:00 p.m.",
+    "fecha": "20 de diciembre de 2026 | 3:00 p.m.",
     "hora": "3:00 p.m.",
-    "start": "2026-12-19T19:40:00Z",
-    "end": "2026-12-19T22:10:00Z",
-    "equipo1": "Barcelona",
+    "start": "2026-12-20T19:45:00Z",
+    "end": "2026-12-20T22:10:00Z",
+    "equipo1": "Deportivo La Coruña",
     "logo1": "https://flagcdn.com/w320/es.png",
-    "equipo2": "Real Sociedad",
+    "equipo2": "Real Madrid",
     "logo2": "https://flagcdn.com/w320/es.png",
     "opciones": [
       {
@@ -302,7 +328,7 @@
       },
       {
         "nombre": "Opción 4",
-        "stream": "https://candyshop.st/live3/tv401882762/index.m3u8?st=57gP27689hV8v32up_SEXA&e=1797721094"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
       },
       {
         "nombre": "Opción 5",
@@ -312,14 +338,14 @@
     "estado": "programado"
   },
   {
-    "fecha": "19 de diciembre de 2026 | 5:30 p.m.",
-    "hora": "5:30 p.m.",
-    "start": "2026-12-19T22:10:00Z",
-    "end": "2026-12-19T24:40:00Z",
-    "equipo1": "River Plate",
-    "logo1": "https://flagcdn.com/w320/ar.png",
-    "equipo2": "Belgrano",
-    "logo2": "https://flagcdn.com/w320/ar.png",
+    "fecha": "20 de diciembre de 2026 | 7:00 p.m.",
+    "hora": "7:00 p.m.",
+    "start": "2026-12-20T23:45:00Z",
+    "end": "2026-12-21T02:10:00Z",
+    "equipo1": "Municipal",
+    "logo1": "https://flagcdn.com/w320/gt.png",
+    "equipo2": "Xelajú",
+    "logo2": "https://flagcdn.com/w320/gt.png",
     "opciones": [
       {
         "nombre": "Opción 1",
