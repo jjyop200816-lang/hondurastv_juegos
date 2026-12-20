@@ -147,7 +147,13 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io de diciembre de 2026 | 11:00 a.m.",
+        "stream": "https://jjyop200816-lang.github.io"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "20 de diciembre de 2026 | 11:00 a.m.",
     "hora": "11:00 a.m.",
     "start": "2026-12-20T15:45:00Z",
     "end": "2026-12-20T18:10:00Z",
