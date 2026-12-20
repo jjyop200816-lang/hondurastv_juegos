@@ -214,7 +214,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://181.119.215.61:8000/play/a07q/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zuniverso.html"
       }
     ],
     "estado": "programado"
@@ -282,7 +282,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zuniverso.html"
       }
     ],
     "estado": "programado"
