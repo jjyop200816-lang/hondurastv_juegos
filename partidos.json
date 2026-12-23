@@ -36,7 +36,7 @@
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "http://201.230.121.85:8000/play/dtvsport/index.m3u8"
+        "stream": "http://186.33.21.71:5800/play/a041/index.m3u8"
       },
       {
         "nombre": "Opción 2",
