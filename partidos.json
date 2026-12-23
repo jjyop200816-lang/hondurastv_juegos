@@ -1,29 +1,25 @@
 [
   {
-    "fecha": "22 de diciembre de 2026 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2026-12-22T19:45:00Z",
-    "end": "2026-12-22T22:45:00Z",
-    "equipo1": "Inter",
-    "logo1": "https://flagcdn.com/w320/it.png",
-    "equipo2": "Lazio",
-    "logo2": "https://flagcdn.com/w320/it.png",
+    "fecha": "23 de diciembre de 2026 | 11:00 a.m.",
+    "hora": "11:00 a.m.",
+    "start": "2026-12-23T15:45:00Z",
+    "end": "2026-12-23T18:45:00Z",
+    "equipo1": "Al-Ahli SFC",
+    "logo1": "https://flagcdn.com/w320/sa.png",
+    "equipo2": "Al-Nassr",
+    "logo2": "https://flagcdn.com/w320/sa.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/ztelemundo.html"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zfoxdeportes.html"
       },
       {
         "nombre": "Opción 2",
-        "stream": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8"
+        "stream": "https://ejemplo-stream.com/live/opcion2/index.m3u8"
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "http://201.230.121.85:8000/play/dtvsport/index.m3u8"
+        "stream": "https://ejemplo-stream.com/live/opcion3/index.m3u8"
       }
     ],
     "estado": "programado"
