@@ -1,13 +1,51 @@
 [
   {
-    "fecha": "27 de diciembre de 2026 | 9:00 a.m.",
-    "hora": "9:00 a.m.",
-    "start": "2026-12-27T13:40:00Z",
-    "end": "2026-12-27T16:20:00Z",
-    "equipo1": "Coventry City",
-    "logo1": "https://flagcdn.com/w320/gb.png",
-    "equipo2": "Chelsea",
-    "logo2": "https://flagcdn.com/w320/gb.png",
+    "fecha": "29 de diciembre de 2026 | 1:00 p.m.",
+    "hora": "1:00 p.m.",
+    "start": "2026-12-29T17:40:00Z",
+    "end": "2026-12-29T20:20:00Z",
+    "equipo1": "Wrexham AFC",
+    "logo1": "https://flagcdn.com/w320/gb-wls.png",
+    "equipo2": "Blackburn Rovers",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de diciembre de 2026 | 2:30 p.m.",
+    "hora": "2:30 p.m.",
+    "start": "2026-12-29T19:10:00Z",
+    "end": "2026-12-29T21:50:00Z",
+    "equipo1": "Hull City",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Leeds United",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": "https://tvsen7.aynaott.com/USA/index.m3u8"
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "29 de diciembre de 2026 | 2:30 p.m.",
+    "hora": "2:30 p.m.",
+    "start": "2026-12-29T19:10:00Z",
+    "end": "2026-12-29T21:50:00Z",
+    "equipo1": "Tottenham Hotspur",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Brighton & Hove Albion",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -19,41 +57,20 @@
       },
       {
         "nombre": "Opción 3",
-        "stream": "https://tvsen7.aynaott.com/USA/index.m3u8"
-      },
-      {
-        "nombre": "Opción 4",
         "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
       }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "27 de diciembre de 2026 | 11:00 a.m.",
-    "hora": "11:00 a.m.",
-    "start": "2026-12-27T15:40:00Z",
-    "end": "2026-12-27T18:20:00Z",
-    "equipo1": "Al-Nassr",
-    "logo1": "https://flagcdn.com/w320/sa.png",
-    "equipo2": "Al-Wasl",
-    "logo2": "https://flagcdn.com/w320/ae.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "27 de diciembre de 2026 | 11:30 a.m.",
-    "hora": "11:30 a.m.",
-    "start": "2026-12-27T16:10:00Z",
-    "end": "2026-12-27T18:50:00Z",
-    "equipo1": "Manchester United",
-    "logo1": "https://flagcdn.com/w320/gb.png",
-    "equipo2": "Nottingham Forest",
-    "logo2": "https://flagcdn.com/w320/gb.png",
+    "fecha": "29 de diciembre de 2026 | 3:15 p.m.",
+    "hora": "3:15 p.m.",
+    "start": "2026-12-29T19:55:00Z",
+    "end": "2026-12-29T22:35:00Z",
+    "equipo1": "Everton",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Manchester City",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
@@ -79,34 +96,18 @@
     "estado": "programado"
   },
   {
-    "fecha": "27 de diciembre de 2026 | 2:00 p.m.",
-    "hora": "2:00 p.m.",
-    "start": "2026-12-27T18:40:00Z",
-    "end": "2026-12-27T21:20:00Z",
-    "equipo1": "Crystal Palace",
-    "logo1": "https://flagcdn.com/w320/gb.png",
-    "equipo2": "Arsenal",
-    "logo2": "https://flagcdn.com/w320/gb.png",
+    "fecha": "29 de diciembre de 2026 | 3:15 p.m.",
+    "hora": "3:15 p.m.",
+    "start": "2026-12-29T19:55:00Z",
+    "end": "2026-12-29T22:35:00Z",
+    "equipo1": "Southampton",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "West Ham",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       {
         "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      },
-      {
-        "nombre": "Opción 3",
         "stream": "http://179.43.96.253:8000/play/a2d2/index.m3u8"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 5",
-        "stream": "http://181.224.200.5:2277/play/aa07/index.m3u8"
       }
     ],
     "estado": "programado"
