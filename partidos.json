@@ -128,11 +128,11 @@
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn2.html"
+        "stream": "http://181.224.200.5:2277/play/aa07/index.m3u8"
       },
       {
         "nombre": "Opción 3",
-        "stream": "http://179.43.96.253:8000/play/a1ys/index.m3u8"
+        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn2.html"
       }
     ],
     "estado": "programado"
