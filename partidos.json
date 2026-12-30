@@ -178,7 +178,7 @@
       },
       {
         "nombre": "Opción 2",
-        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
+        "stream": "https://acceso.mediosdecostarica.com:3547/hybrid/play.m3u8"
       }
     ],
     "estado": "programado"
