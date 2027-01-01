@@ -1,186 +1,106 @@
 [
   {
-    "fecha": "30 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-30T19:10:00Z",
-    "end": "2026-12-30T22:00:00Z",
+    "fecha": "1 de enero de 2027 | 11:30 a.m. EST",
+    "hora": "11:30 a.m.",
+    "start": "2027-01-01T16:15:00Z",
+    "end": "2027-01-01T18:40:00Z",
+    "equipo1": "Al-Nassr",
+    "logo1": "https://flagcdn.com/w320/sa.png",
+    "equipo2": "Al-Hilal SFC",
+    "logo2": "https://flagcdn.com/w320/sa.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": null
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de enero de 2027 | 3:00 p.m. EST",
+    "hora": "3:00 p.m.",
+    "start": "2027-01-01T19:45:00Z",
+    "end": "2027-01-01T22:10:00Z",
+    "equipo1": "Leeds United",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Everton",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      {
+        "nombre": "Opción 1",
+        "stream": null
+      },
+      {
+        "nombre": "Opción 2",
+        "stream": null
+      }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "1 de enero de 2027 | Sin confirmar",
+    "hora": "Por confirmar",
+    "start": null,
+    "end": null,
     "equipo1": "Coventry City",
     "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Brentford",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Por confirmar (Francia)",
+    "logo2": "https://flagcdn.com/w320/fr.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
-      }
+      { "nombre": "Opción 1", "stream": null },
+      { "nombre": "Opción 2", "stream": null },
+      { "nombre": "Opción 3", "stream": null },
+      { "nombre": "Opción 4", "stream": null },
+      { "nombre": "Opción 5", "stream": null }
     ],
-    "estado": "programado"
+    "estado": "sin_programar_hoy"
   },
   {
-    "fecha": "30 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-30T19:10:00Z",
-    "end": "2026-12-30T22:00:00Z",
-    "equipo1": "Crystal Palace",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "AFC Bournemouth",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "fecha": "1 de enero de 2027 | Sin confirmar",
+    "hora": "Por confirmar",
+    "start": null,
+    "end": null,
+    "equipo1": "Partido Francia",
+    "logo1": "https://flagcdn.com/w320/fr.png",
+    "equipo2": "Por confirmar",
+    "logo2": "https://flagcdn.com/w320/fr.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://181.78.211.244:8005/play/a08w/index.m3u8"
-      }
+      { "nombre": "Opción 1", "stream": null },
+      { "nombre": "Opción 2", "stream": null },
+      { "nombre": "Opción 3", "stream": null }
     ],
-    "estado": "programado"
+    "estado": "sin_programar_hoy"
   },
   {
-    "fecha": "30 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-30T19:10:00Z",
-    "end": "2026-12-30T22:00:00Z",
-    "equipo1": "Fulham",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Arsenal",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "fecha": "1 de enero de 2027 | Sin confirmar",
+    "hora": "Por confirmar",
+    "start": null,
+    "end": null,
+    "equipo1": "Partido Italia",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Por confirmar",
+    "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "http://190.185.121.102:58092/play/a00d/index.m3u8"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria3.html"
-      },
-      {
-        "nombre": "Opción 5",
-        "stream": "https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8"
-      }
+      { "nombre": "Opción 1", "stream": null },
+      { "nombre": "Opción 2", "stream": null },
+      { "nombre": "Opción 3", "stream": null }
     ],
-    "estado": "programado"
+    "estado": "sin_programar_hoy"
   },
   {
-    "fecha": "30 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-30T19:10:00Z",
-    "end": "2026-12-30T22:00:00Z",
-    "equipo1": "Manchester United",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Sunderland",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "fecha": "1 de enero de 2027 | Sin confirmar",
+    "hora": "Por confirmar",
+    "start": null,
+    "end": null,
+    "equipo1": "Partido Panamá",
+    "logo1": "https://flagcdn.com/w320/pa.png",
+    "equipo2": "Por confirmar",
+    "logo2": "https://flagcdn.com/w320/pa.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "http://38.224.22.255:8000/play/a00l/index.m3u8"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn4.html"
-      },
-      {
-        "nombre": "Opción 4",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria1.html"
-      }
+      { "nombre": "Opción 1", "stream": null },
+      { "nombre": "Opción 2", "stream": null },
+      { "nombre": "Opción 3", "stream": null }
     ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "30 de diciembre de 2026 | 2:30 p.m.",
-    "hora": "2:30 p.m.",
-    "start": "2026-12-30T19:10:00Z",
-    "end": "2026-12-30T22:00:00Z",
-    "equipo1": "Newcastle",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Nottingham Forest",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zespn2.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "30 de diciembre de 2026 | 3:15 p.m.",
-    "hora": "3:15 p.m.",
-    "start": "2026-12-30T19:55:00Z",
-    "end": "2026-12-30T22:45:00Z",
-    "equipo1": "Aston Villa",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Liverpool",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "http://181.224.200.5:2277/play/aa07/index.m3u8"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn2.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "30 de diciembre de 2026 | 3:15 p.m.",
-    "hora": "3:15 p.m.",
-    "start": "2026-12-30T19:55:00Z",
-    "end": "2026-12-30T22:45:00Z",
-    "equipo1": "Ipswich Town",
-    "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Chelsea",
-    "logo2": "https://flagcdn.com/w320/gb-eng.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria5.html"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria4.html"
-      },
-      {
-        "nombre": "Opción 3",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn3.html"
-      }
-    ],
-    "estado": "programado"
-  },
-  {
-    "fecha": "30 de diciembre de 2026 | 9:00 p.m.",
-    "hora": "9:00 p.m.",
-    "start": "2026-12-31T01:40:00Z",
-    "end": "2026-12-31T04:30:00Z",
-    "equipo1": "CS Cartaginés",
-    "logo1": "https://flagcdn.com/w320/cr.png",
-    "equipo2": "Deportivo Saprissa",
-    "logo2": "https://flagcdn.com/w320/cr.png",
-    "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://167.249.23.67:8000/play/a035/index.m3u8?hls"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://acceso.mediosdecostarica.com:3547/hybrid/play.m3u8"
-      }
-    ],
-    "estado": "programado"
+    "estado": "sin_programar_hoy"
   }
 ]
