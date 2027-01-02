@@ -72,7 +72,7 @@
     "equipo2": "Crystal Palace",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/9f21d0" }
+      { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/FOX/playlist.m3u8" }
     ],
     "estado": "programado"
   },
