@@ -87,7 +87,7 @@
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" },
-      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/6e95c2" },
+      { "nombre": "Opción 2", "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/1f48d7" },
       { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/7a13e9" }
     ],
