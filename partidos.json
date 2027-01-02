@@ -1,39 +1,214 @@
 [
   {
-    "fecha": "1 de enero de 2027 | 11:30 a.m.",
-    "hora": "11:30 a.m.",
-    "start": "2027-01-01T16:15:00Z",
-    "end": "2027-01-01T18:40:00Z",
-    "equipo1": "Al-Nassr",
-    "logo1": "https://flagcdn.com/w320/sa.png",
-    "equipo2": "Al-Hilal SFC",
-    "logo2": "https://flagcdn.com/w320/sa.png",
+    "fecha": "2 de enero de 2027 | 7:30 a.m.",
+    "hora": "7:30 a.m.",
+    "start": "2027-01-02T12:10:00Z",
+    "end": "2027-01-02T14:50:00Z",
+    "equipo1": "Brighton & Hove Albion",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Manchester United",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria2.html"
-      }
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/8f92a1" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/3d71c4" },
+      { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/9e04b7" },
+      { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/6a28f0" },
+      { "nombre": "Opción 5", "stream": "https://stream.ejemplo.local/live/1c55e2" }
     ],
     "estado": "programado"
   },
   {
-    "fecha": "1 de enero de 2027 | 3:00 p.m.",
-    "hora": "3:00 p.m.",
-    "start": "2027-01-01T19:45:00Z",
-    "end": "2027-01-01T22:10:00Z",
-    "equipo1": "Leeds United",
+    "fecha": "2 de enero de 2027 | 8:00 a.m.",
+    "hora": "8:00 a.m.",
+    "start": "2027-01-02T12:40:00Z",
+    "end": "2027-01-02T15:20:00Z",
+    "equipo1": "Rayo Vallecano",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Atlético",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/4b19d8" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/7f30a5" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 9:00 a.m.",
+    "hora": "9:00 a.m.",
+    "start": "2027-01-02T13:40:00Z",
+    "end": "2027-01-02T16:20:00Z",
+    "equipo1": "Fiorentina",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Lazio",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/2e84c1" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:00 a.m.",
+    "hora": "10:00 a.m.",
+    "start": "2027-01-02T14:40:00Z",
+    "end": "2027-01-02T17:20:00Z",
+    "equipo1": "Arsenal",
     "logo1": "https://flagcdn.com/w320/gb-eng.png",
-    "equipo2": "Everton",
+    "equipo2": "Ipswich Town",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      {
-        "nombre": "Opción 1",
-        "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8"
-      },
-      {
-        "nombre": "Opción 2",
-        "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html"
-      }
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/5d12f9" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/8a67b3" },
+      { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/0c43e6" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:00 a.m.",
+    "hora": "10:00 a.m.",
+    "start": "2027-01-02T14:40:00Z",
+    "end": "2027-01-02T17:20:00Z",
+    "equipo1": "Brentford",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Crystal Palace",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/9f21d0" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:00 a.m.",
+    "hora": "10:00 a.m.",
+    "start": "2027-01-02T14:40:00Z",
+    "end": "2027-01-02T17:20:00Z",
+    "equipo1": "Liverpool",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Coventry City",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/3b76a8" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/6e95c2" },
+      { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/1f48d7" },
+      { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/7a13e9" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:00 a.m.",
+    "hora": "10:00 a.m.",
+    "start": "2027-01-02T14:40:00Z",
+    "end": "2027-01-02T17:20:00Z",
+    "equipo1": "Nottingham Forest",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Fulham",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/4c82b1" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:00 a.m.",
+    "hora": "10:00 a.m.",
+    "start": "2027-01-02T14:40:00Z",
+    "end": "2027-01-02T17:20:00Z",
+    "equipo1": "Sunderland",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Hull City",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/2d59f4" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 10:15 a.m.",
+    "hora": "10:15 a.m.",
+    "start": "2027-01-02T14:55:00Z",
+    "end": "2027-01-02T17:35:00Z",
+    "equipo1": "Levante",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Valencia",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/8e34c6" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 12:00 p.m.",
+    "hora": "12:00 p.m.",
+    "start": "2027-01-02T16:40:00Z",
+    "end": "2027-01-02T19:20:00Z",
+    "equipo1": "Roma",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Frosinone",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/5a07d3" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 12:30 p.m.",
+    "hora": "12:30 p.m.",
+    "start": "2027-01-02T17:10:00Z",
+    "end": "2027-01-02T19:50:00Z",
+    "equipo1": "AFC Bournemouth",
+    "logo1": "https://flagcdn.com/w320/gb-eng.png",
+    "equipo2": "Aston Villa",
+    "logo2": "https://flagcdn.com/w320/gb-eng.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/9c61e8" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/3f18b5" },
+      { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/6d44a2" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 12:30 p.m.",
+    "hora": "12:30 p.m.",
+    "start": "2027-01-02T17:10:00Z",
+    "end": "2027-01-02T19:50:00Z",
+    "equipo1": "Real Sociedad",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Osasuna",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/1b90f7" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 2:45 p.m.",
+    "hora": "2:45 p.m.",
+    "start": "2027-01-02T19:25:00Z",
+    "end": "2027-01-02T22:05:00Z",
+    "equipo1": "AC Monza",
+    "logo1": "https://flagcdn.com/w320/it.png",
+    "equipo2": "Milan",
+    "logo2": "https://flagcdn.com/w320/it.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/7e52c9" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/4a88d1" }
+    ],
+    "estado": "programado"
+  },
+  {
+    "fecha": "2 de enero de 2027 | 3:00 p.m.",
+    "hora": "3:00 p.m.",
+    "start": "2027-01-02T19:40:00Z",
+    "end": "2027-01-02T22:20:00Z",
+    "equipo1": "Espanyol",
+    "logo1": "https://flagcdn.com/w320/es.png",
+    "equipo2": "Barcelona",
+    "logo2": "https://flagcdn.com/w320/es.png",
+    "opciones": [
+      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/0f37b4" },
+      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/5c79e0" },
+      { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/8d15a6" },
+      { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/2a63f8" },
+      { "nombre": "Opción 5", "stream": "https://stream.ejemplo.local/live/6b91c3" }
     ],
     "estado": "programado"
   }
