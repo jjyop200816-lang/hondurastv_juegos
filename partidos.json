@@ -10,7 +10,7 @@
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" },
-      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/3d71c4" },
+      { "nombre": "Opción 2", "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/9e04b7" },
       { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/6a28f0" },
       { "nombre": "Opción 5", "stream": "https://stream.ejemplo.local/live/1c55e2" }
@@ -56,7 +56,7 @@
     "equipo2": "Ipswich Town",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/5d12f9" },
+      { "nombre": "Opción 1", "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html" },
       { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/8a67b3" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/0c43e6" }
     ],
@@ -159,8 +159,8 @@
     "equipo2": "Aston Villa",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/9c61e8" },
-      { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/3f18b5" },
+      { "nombre": "Opción 1", "stream": "http://15.204.246.24:8080/UNIVERSO/index.m3u8" },
+      { "nombre": "Opción 2", "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/zdazn1.html" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/6d44a2" }
     ],
     "estado": "programado"
