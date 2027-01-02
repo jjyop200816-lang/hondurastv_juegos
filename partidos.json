@@ -87,7 +87,7 @@
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
       { "nombre": "Opción 1", "stream": "https://jjyop200816-lang.github.io/hondurastv_juegos/asiria5.html" },
-      { "nombre": "Opción 2", "stream": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8" },
+      { "nombre": "Opción 2", "stream": "https://candyshop.st/live3/tv401879181/index.m3u8?st=8NOd9MaUt-9JSy29BjMvxQ&e=1798912807|Referer=https%3A//xstream.st/livetv.php%3Fstream%3Dtv401879181&Origin=https%3A//xstream.st/livetv.php%3Fstream%3Dtv401879181&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/111.0.0.0%20Safari/537.36" },
       { "nombre": "Opción 3", "stream": "http://45.163.139.42:8000/play/a02k/index.m3u8" },
       { "nombre": "Opción 4", "stream": "http://186.33.57.100:8000/play/a1xb/index.m3u8" }
     ],
