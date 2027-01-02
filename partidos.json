@@ -9,7 +9,7 @@
     "equipo2": "Manchester United",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/8f92a1" },
+      { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" },
       { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/3d71c4" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/9e04b7" },
       { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/6a28f0" },
@@ -86,7 +86,7 @@
     "equipo2": "Coventry City",
     "logo2": "https://flagcdn.com/w320/gb-eng.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/3b76a8" },
+      { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" },
       { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/6e95c2" },
       { "nombre": "Opción 3", "stream": "https://stream.ejemplo.local/live/1f48d7" },
       { "nombre": "Opción 4", "stream": "https://stream.ejemplo.local/live/7a13e9" }
@@ -145,7 +145,7 @@
     "equipo2": "Frosinone",
     "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/5a07d3" }
+      { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" }
     ],
     "estado": "programado"
   },
@@ -189,7 +189,7 @@
     "equipo2": "Milan",
     "logo2": "https://flagcdn.com/w320/it.png",
     "opciones": [
-      { "nombre": "Opción 1", "stream": "https://stream.ejemplo.local/live/7e52c9" },
+      { "nombre": "Opción 1", "stream": "https://streaming.onnethn.com/TELEMUNDO/index.m3u8" },
       { "nombre": "Opción 2", "stream": "https://stream.ejemplo.local/live/4a88d1" }
     ],
     "estado": "programado"
